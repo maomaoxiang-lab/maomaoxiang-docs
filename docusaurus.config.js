@@ -8,7 +8,8 @@ const config = {
 
   url: 'https://docs.maomaoxiang.com',
   baseUrl: '/',
-  organizationName: 'FLOOR5858',
+  trailingSlash: true,
+  organizationName: 'maomaoxiang-lab',
   projectName: 'maomaoxiang-docs',
   onBrokenLinks: 'warn',
   markdown: {
@@ -31,7 +32,7 @@ const config = {
           path: 'docs',
           routeBasePath: '/',
           sidebarPath: require.resolve('./sidebars.js'),
-          editUrl: 'https://github.com/FLOOR5858/maomaoxiang-docs/edit/main/',
+          editUrl: 'https://github.com/maomaoxiang-lab/maomaoxiang-docs/edit/main/',
           showLastUpdateTime: true,
         },
         blog: false,
@@ -66,7 +67,7 @@ const config = {
             ],
           },
           { href: 'https://blog.maomaoxiang.com', label: '技术博客', position: 'right' },
-          { href: 'https://github.com/FLOOR5858/maomaoxiang-docs', label: 'GitHub', position: 'right' },
+          { href: 'https://github.com/maomaoxiang-lab/maomaoxiang-docs', label: 'GitHub', position: 'right' },
         ],
       },
       footer: {
@@ -85,7 +86,7 @@ const config = {
             title: '社区',
             items: [
               { label: '技术博客', href: 'https://blog.maomaoxiang.com' },
-              { label: 'GitHub', href: 'https://github.com/FLOOR5858' },
+              { label: 'GitHub', href: 'https://github.com/maomaoxiang-lab' },
             ],
           },
         ],
